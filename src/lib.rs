@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 // SPDX-License-Identifier: Apache-2.0
 //! SigmaOS-boot-manager — systemd-boot/GRUB-style boot entry manager.
 //!
