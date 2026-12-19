@@ -1,6 +1,6 @@
 ---
 name: sigmaos-boot-manager-maintenance
-description: Maintain SigmaOS-boot-manager (system): Boot manager component for SigmaOS
+description: "Maintain SigmaOS-boot-manager (system): Boot manager component for SigmaOS"
 ---
 
 # SigmaOS-boot-manager Maintenance & Parity Skill
