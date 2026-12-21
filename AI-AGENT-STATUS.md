@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-boot-manager
 - **Description:** Boot manager component for SigmaOS
-- **Implementation:** Rust crate — 2 source file(s), ~644 LOC
+- **Implementation:** Rust — 3 source file(s), ~654 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs(readme): document entry model, CLI surface, shipped-boot relationship (2026-12-20)
+- **Last commit:** docs(skill): fill maintenance status from STATUS.md + README touch-ups (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
