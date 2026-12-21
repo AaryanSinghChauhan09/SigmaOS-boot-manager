@@ -1,6 +1,6 @@
 # SigmaOS-boot-manager Component Wiki
 
-Boot manager component for SigmaOS
+systemd-boot/GRUB-style boot entry manager
 
 ## Component contract
 
