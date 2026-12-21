@@ -3,7 +3,7 @@ name = "SigmaOS-boot-manager"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Boot manager component for SigmaOS"
+description = "systemd-boot/GRUB-style boot entry manager"
 upstream = []
 
 [contract]
