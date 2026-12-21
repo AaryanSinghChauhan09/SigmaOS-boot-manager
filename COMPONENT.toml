@@ -7,7 +7,7 @@ description = "systemd-boot/GRUB-style boot entry manager"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-boot-manager"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
