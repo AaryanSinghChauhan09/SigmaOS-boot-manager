@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Boot manager component for SigmaOS
+- **Description:** systemd-boot/GRUB-style boot entry manager
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-boot-manager` · Version `0.1.0` · Kind `sysadmin` · Category `System Services`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
