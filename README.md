@@ -50,7 +50,7 @@ shipped images.
 
 ## See Also
 
-- [SigmaOS-ab-boot](https://github.com/AaryanSinghChauhan09/SigmaOS-ab-boot) — A/B slot state machine (try_boot/good/bad)
+- [SigmaOS-ab-boot](https://github.com/AaryanSinghChauhan09/SigmaOS-ab-boot) — A/B slot state machine (try_boot/good/bad) — A/B bootloader slot management with try-boot and auto-rollback.
 - [SigmaOS-grub](https://github.com/AaryanSinghChauhan09/SigmaOS-grub) — GRUB config/entry manager
 - [SigmaOS-sigma-bootloader](https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-bootloader) — modular Rust bootloader
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — shipped bootloaders
