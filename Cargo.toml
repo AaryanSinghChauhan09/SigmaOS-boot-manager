@@ -3,7 +3,7 @@ name = "SigmaOS-boot-manager"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS sigmaos-boot-manager component"
+description = "systemd-boot/GRUB-style boot entry manager"
 
 [lib]
 name = "sigmaos_boot_manager"
