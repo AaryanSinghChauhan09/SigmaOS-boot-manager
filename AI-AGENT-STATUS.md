@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 3 source file(s), ~654 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs(skill): sync skills/ mirror with filled .agents status (2026-12-21)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: fix See Also links to match link targets and add descriptions (2026-12-22)
+- **Working tree:** clean
 
 ## Connection status
 
