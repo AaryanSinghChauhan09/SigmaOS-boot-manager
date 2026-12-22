@@ -4,7 +4,7 @@ systemd-boot/GRUB-style boot entry manager
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-boot-manager`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
