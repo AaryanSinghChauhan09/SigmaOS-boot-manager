@@ -61,3 +61,7 @@ shipped images.
 - [SigmaOS-sigma-bootloader](https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-bootloader) — modular Rust bootloader
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — shipped bootloaders
 - [SigmaOS-efivar](https://github.com/AaryanSinghChauhan09/SigmaOS-efivar) — EFI variable runtime
+
+## Depends on
+
+- [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system) — Base system orchestration, process supervision, and resource management
